@@ -3,15 +3,17 @@ Contributing guidelines and rules
 
 ## Technologies
 
-For unit testing: https://github.com/stretchr/testify , we enforce a minimum of 80% code coverage of non-generated code.
-Integration tests: TODO find a Go library that allow Docker control from the tests
-Golang: minim Go 1.12
-Linters: https://github.com/golangci/golangci-lint TODO config yaml
-CI/CD: TODO try Github Actions
+* For unit testing: https://github.com/stretchr/testify , we enforce a minimum of 80% code coverage of non-generated code.
+* Interface Mocks: TODO see if testify mocks can be automatically generated and are good enough
+* Integration tests: TODO find a Go library that allow Docker control from the tests
+* Golang: minim Go 1.12
+* Linters: https://github.com/golangci/golangci-lint TODO config yaml
+* CI/CD: TODO try Github Actions
 
 ## Flow
+
 1. Find or create an Issue
-2. Make a PR related to the Issue number
-3. A series of automated liners and tests will run to confirm the changes
-4. A manual code review will be done
+1. Make a PR related to the Issue number
+1. A series of automated liners and tests will run to confirm the changes
+1. A manual code review will be done
 
