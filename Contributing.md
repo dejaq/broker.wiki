@@ -6,9 +6,11 @@ Contributing guidelines and rules
 * For unit testing: https://github.com/stretchr/testify , we enforce a minimum of 80% code coverage of non-generated code.
 * Interface Mocks: TODO see if testify mocks can be automatically generated and are good enough
 * Integration tests: TODO find a Go library that allow Docker control from the tests
-* Golang: minim Go 1.12
+* Golang: minimum version Go 1.13
 * Linters: https://github.com/golangci/golangci-lint TODO config yaml
-* CI/CD: TODO try Github Actions
+* CI/CD: Github Actions (TODO make the config)
+* Logging: https://godoc.org/github.com/sirupsen/logrus
+* Errors: our own custom errors, see common/errors/
 
 ## Flow
 
