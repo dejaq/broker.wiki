@@ -12,6 +12,12 @@ Contributing guidelines and rules
 * Logging: https://godoc.org/github.com/sirupsen/logrus
 * Errors: our own custom errors, see common/errors/
 
+## Procedures 
+
+* restrict from pushing directly to master https://help.github.com/en/github/administering-a-repository/configuring-protected-branches
+* require at least one approval for a PR before merging https://help.github.com/en/github/administering-a-repository/about-required-reviews-for-pull-requests
+* block PRs when Linters and Go Unit Tests fail
+
 ## Flow
 
 1. Find or create an Issue
