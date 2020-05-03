@@ -13,10 +13,11 @@ Contributing guidelines and rules
 * Errors: our own custom errors, see common/errors/
 
 ## Procedures 
-
+* protect Git branches of (master and all release*) https://help.github.com/en/github/administering-a-repository/about-protected-branches
 * restrict from pushing directly to master https://help.github.com/en/github/administering-a-repository/configuring-protected-branches
 * require at least one approval for a PR before merging https://help.github.com/en/github/administering-a-repository/about-required-reviews-for-pull-requests
 * block PRs when Linters and Go Unit Tests fail
+* enforce a Git linear history (only squash allowed) https://help.github.com/en/github/administering-a-repository/requiring-a-linear-commit-history
 
 ## Flow
 
