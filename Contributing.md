@@ -4,7 +4,12 @@ Contributing guidelines and rules
 ## Technologies
 
 * Golang: minimum version Go 1.14
-* Linters: https://github.com/golangci/golangci-lint TODO config yaml
+* Linters: https://github.com/golangci/golangci-lint v1.26.0   
+```
+   GO111MODULE=on go get github.com/golangci/golangci-lint/cmd/golangci-lint@v1.26.0
+   golangci-lint -v
+```
+
 * CI/CD: Github Actions (TODO make the config)
 * Logging: https://godoc.org/github.com/sirupsen/logrus
 * Errors: our own custom errors, see common/errors/
